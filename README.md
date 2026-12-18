@@ -111,7 +111,8 @@ cd Kardo-public
 
 ## 授權與聲明 (License & Acknowledgments)
 
-- **授權條款**：本專案採用 [Apache License 2.0](LICENSE) 授權。
+- **授權條款**：本專案之**原始碼**採用 [Apache License 2.0](LICENSE) 授權。
+- **品牌與圖示保留所有權利（All Rights Reserved）**：`Kardo` 名稱、App Icon（含 `media/app_icon_round.png` 及 `app/src/main/res/` 下之 `ic_launcher*` 資源）與宣傳視覺素材（`media/`）**不適用 Apache License 2.0**，保留所有權利。未經作者書面授權，禁止於任何衍生專案、Fork 再散布版本或上架應用程式中使用、重製或修改上述圖示與品牌識別；若基於本專案原始碼發佈衍生版本，請自行替換應用程式圖示與名稱。
 - **第三方資源致謝**：
   - **字型**：`Outfit` 與 `Space Mono`（SIL Open Font License 1.1，來源：Google Fonts）
   - **圖示**：20 款生活消費分類圖示來自 [Lucide Icons](https://lucide.dev/)（ISC License）
