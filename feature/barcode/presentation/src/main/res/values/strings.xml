@@ -1,0 +1,51 @@
+<resources>
+    <!-- App / Home -->
+    <string name="kardo_home_title">Kardo</string>
+    <string name="barcode_card_brand_name" translatable="false">KARDO</string>
+    <string name="kardo_home_empty_hint">卡匣目前是空的！\n點一下下方「+」把常用條碼加進來</string>
+    <string name="kardo_home_preview_note">此處為桌面小工具即時預覽，點擊下方槽位即可切換條碼。</string>
+    <string name="cd_dismiss_preview_note">關閉預覽提示</string>
+    <string name="cd_switch_to_light_theme">切換為淺色主題</string>
+    <string name="cd_switch_to_dark_theme">切換為深色主題</string>
+
+    <!-- List -->
+    <string name="kardo_list_title">條碼清單</string>
+    <string name="kardo_list_selected_count">已選 %1$d 張</string>
+    <string name="kardo_list_empty_title">還沒有任何條碼</string>
+    <string name="kardo_list_empty_subtitle">點擊右下角「+」新增你的第一個發票載具或會員條碼。</string>
+    <string name="cd_add_barcode">新增條碼</string>
+
+    <!-- Create / Edit -->
+    <string name="create_barcode_title">新增條碼</string>
+    <string name="edit_barcode_title">編輯條碼</string>
+    <string name="section_icon_and_color">圖示與顏色</string>
+    <string name="icon_picker_title">選擇圖示</string>
+    <string name="cd_more_icons">更多圖示</string>
+    <string name="section_content_input">條碼內容</string>
+    <string name="section_live_preview">即時預覽</string>
+    <string name="label_title_placeholder">名稱（例：手機條碼、7-ELEVEN）</string>
+    <string name="label_code_placeholder">條碼內容（有加 / 自動視為載具）</string>
+    <string name="badge_carrier_code39">載具 · Code 39</string>
+    <string name="badge_member_code128">條碼 · Code 128</string>
+    <string name="action_save">儲存卡片</string>
+    <string name="action_delete">刪除</string>
+    <string name="delete_dialog_title">確定要刪除此條碼嗎？</string>
+    <string name="delete_dialog_message">刪除後將同步從桌面小工具移除。</string>
+    <string name="delete_dialog_confirm">刪除</string>
+    <string name="delete_dialog_cancel">取消</string>
+    <string name="preview_default_title">條碼預覽</string>
+    <string name="preview_default_code">/KARDO01</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_title">請輸入條碼名稱</string>
+    <string name="error_empty_code">請輸入條碼內容</string>
+    <string name="error_invalid_code39">載具僅支援英數與 - . $ / + % 符號</string>
+    <string name="error_invalid_code128">會員條碼僅支援標準 ASCII 字元</string>
+    <string name="error_encoding_failed">無法產生條碼，請檢查內容格式</string>
+
+    <!-- Barcode Preview -->
+    <string name="barcode_preview_title">條碼預覽</string>
+    <string name="barcode_preview_not_found_title">找不到此條碼</string>
+    <string name="barcode_preview_not_found_subtitle">此條碼可能已被刪除或無效，請返回重新選擇。</string>
+    <string name="barcode_preview_back_action">返回</string>
+</resources>

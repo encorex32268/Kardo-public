@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kardo_widget_description">快速出示發票載具與會員條碼</string>
+    <string name="kardo_widget_empty_hint">點擊開啟 Kardo 加入條碼</string>
+    <string name="kardo_widget_error_fallback">無法顯示條碼小工具，請點擊開啟 Kardo</string>
+    <string name="kardo_widget_add_content_description">開啟 Kardo 管理條碼</string>
+    <string name="kardo_widget_edit_content_description">編輯或管理條碼</string>
+    <string name="kardo_widget_prev_page_content_description">上一頁條碼</string>
+    <string name="kardo_widget_next_page_content_description">下一頁條碼</string>
+    <string name="kardo_widget_barcode_content_description">%1$s 條碼</string>
+    <string name="kardo_widget_brand_name" translatable="false">KARDO</string>
+</resources>

@@ -1,0 +1,9 @@
+# Exclude design prototypes and non-Kotlin web assets from GitHub language stats
+design/** linguist-documentation
+*.html linguist-vendored
+*.css linguist-vendored
+*.js linguist-vendored
+
+# Exclude Gradle wrapper scripts from language stats
+gradlew linguist-vendored
+gradlew.bat linguist-vendored

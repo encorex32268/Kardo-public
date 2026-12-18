@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="error_bad_request">Invalid request.</string>
+    <string name="error_request_timeout">The request timed out.</string>
+    <string name="error_unauthorized">Unauthorized access.</string>
+    <string name="error_forbidden">Access forbidden.</string>
+    <string name="error_not_found">Requested resource was not found.</string>
+    <string name="error_conflict">A data conflict occurred.</string>
+    <string name="error_too_many_requests">Too many requests. Please try again later.</string>
+    <string name="error_no_internet">No internet connection.</string>
+    <string name="error_payload_too_large">The request payload is too large.</string>
+    <string name="error_server">A server error occurred.</string>
+    <string name="error_service_unavailable">Service is currently unavailable.</string>
+    <string name="error_serialization">Failed to parse data.</string>
+    <string name="error_disk_full">Device storage is full.</string>
+    <string name="error_local_not_found">Item was not found locally.</string>
+    <string name="error_unknown">An unknown error occurred.</string>
+</resources>
