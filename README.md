@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="media/app_icon_round.png" width="120" alt="Kardo App Icon" />
+
 # Kardo
 
 **結帳不開 App，桌面小工具一秒切換載具與會員條碼。**
@@ -16,6 +18,10 @@
 ---
 
 **Kardo**（`com.lihan.kardo`）是一款專注於顯示「**台灣電子發票載具**」與「**會員條碼**」的離線優先 Android 應用程式。採用 **Tactile Neo-Pop（新普普實體卡匣）** 設計系統，透過 **桌面小工具（`KardoWidget`）** 讓使用者免開 App 即可在桌面快速切換通路並出示條碼。
+
+<p align="center">
+  <img src="media/kardo-promo-16x9.gif" width="720" alt="Kardo Promo Preview" />
+</p>
 
 ---
 
